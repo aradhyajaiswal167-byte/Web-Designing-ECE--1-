@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assignment 14 - Nested & Responsive Tables</title>
+</head>
+<body>
+  <h1>Department Inventory (Responsive & Nested)</h1>
+
+  <!-- Responsive wrapper allows horizontal scroll on small screens -->
+  <div style="overflow-x: auto;">
+    <table border="1" cellpadding="8" cellspacing="0" width="100%">
+      <thead>
+        <tr>
+          <th>Lab Name</th>
+          <th>In-Charge</th>
+          <th>Equipment Breakdown (Nested Table)</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Computer Lab 1</td>
+          <td>Prof. Sharma</td>
+          <td>
+            <!-- Nested Table -->
+            <table border="1" cellpadding="4" cellspacing="0" width="100%">
+              <tr>
+                <th>Item</th>
+                <th>Quantity</th>
+              </tr>
+              <tr>
+                <td>Desktop PCs</td>
+                <td>40</td>
+              </tr>
+              <tr>
+                <td>Projectors</td>
+                <td>1</td>
+              </tr>
+            </table>
+          </td>
+          <td>Operational</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</body>
+</html>
