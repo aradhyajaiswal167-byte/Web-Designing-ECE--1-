@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Assignment 11 - Web Accessibility</title>
+</head>
+<body>
+  <!-- Skip link for keyboard and screen reader users -->
+  <a href="#main-content">Skip to main content</a>
+
+  <header>
+    <h1>Accessible Web Page</h1>
+    <nav aria-label="Primary Navigation">
+      <ul>
+        <li><a href="#articles">Articles</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <article id="articles">
+      <h2>Why Accessibility Matters</h2>
+      <img src="https://www.linkedin.com/pulse/web3-explained-why-you-might-finally-own-internet-daniel-murphy-pazye" alt="Diagram showing keyboard navigation and screen reader flow">
+      <p>Semantic HTML landmarks and descriptive <code>alt</code> attributes make websites usable for everyone.</p>
+      
+      <!-- Accessible button with ARIA attribute -->
+      <button type="button" aria-label="Download accessibility checklist PDF">Download Guide</button>
+    </article>
+  </main>
+
+  <footer id="contact">
+    <p>&copy; 2026 Accessible Web Workshop</p>
+  </footer>
+</body>
+</html>
