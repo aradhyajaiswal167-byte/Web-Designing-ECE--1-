@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Assignment 16 - Select, Textarea & Buttons</title>
+</head>
+<body>
+  <h1>Course Feedback Form</h1>
+  <form action="#" method="post">
+    <label for="course">Select Course:</label><br>
+    <select id="course" name="course">
+      <optgroup label="Core Subjects">
+        <option value="cpp">C++ Programming</option>
+        <option value="ds">Data Structures</option>
+      </optgroup>
+      <optgroup label="Workshops">
+        <option value="wd1" selected>Web Designing Workshop-1</option>
+        <option value="iot">Arduino & Sensors</option>
+      </optgroup>
+    </select>
+    <br><br>
+
+    <label for="comments">Additional Comments:</label><br>
+    <textarea id="comments" name="comments" rows="5" cols="40" placeholder="Write your feedback here..."></textarea>
+    <br><br>
+
+    <button type="submit">Submit Feedback</button>
+    <button type="reset">Clear Form</button>
+    <button type="button" onclick="alert('Draft saved!')">Save Draft</button>
+  </form>
+</body>
+</html>
